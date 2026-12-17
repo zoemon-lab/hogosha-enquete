@@ -1,0 +1,27 @@
+{
+  "name": "ホゴシャアンケート｜保護者アンケートの用紙づくりと集計",
+  "short_name": "ホゴシャアンケート",
+  "description": "質問：4段階（そう思う・ややそう思う・あまり思わない・思わない）、「分からない」を入れるか、分野の見出し（学習・生活・安全・連絡）。自由記述：1〜2問。用紙：A4、質問と○をつける欄、学年に○、回収の締め切り。入力：1枚を数字1行（例：43",
+  "id": "/hogosha-enquete/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#7c3aed",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
